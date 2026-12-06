@@ -1,0 +1,4 @@
+backups/*.sql 
+config/mysql-backup.cnf 
+*.log 
+Thumbs.db
